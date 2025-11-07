@@ -1,0 +1,14 @@
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.exe
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.deps.json
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.runtimeconfig.json
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.dll
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\bin\Debug\net9.0\HelloWorld.pdb
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfoInputs.cache
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.AssemblyInfo.cs
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.csproj.CoreCompileInputs.cache
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.dll
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.dll
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
