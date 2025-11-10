@@ -12,3 +12,4 @@ c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\refint\HelloWorld.
 c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.pdb
 c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.genruntimeconfig.cache
 c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\ref\HelloWorld.dll
+c:\Users\hanni\Desktop\HelloWorld\HelloWorld\obj\Debug\net9.0\HelloWorld.sourcelink.json

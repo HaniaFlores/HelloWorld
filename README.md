@@ -4,7 +4,7 @@ A “Hello, World!” console application in C# that uses the official .NET proj
 
 Created to demonstrate an end-to-end workflow with Visual Studio Code and GitHub.
 
-[Software Demo Video](http://youtube.link.goes.here)
+[Software Demo Video](https://www.youtube.com/watch?v=ZgGBwu8zwK0)
 
 # Development Environment
 
